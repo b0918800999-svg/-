@@ -1,0 +1,6 @@
+{
+  "name": "佳萍彩虹拼圖 Pro",
+  "description": "全新可愛Q版風格的佳萍彩虹拼圖 Pro！上傳個人照片後自動裁切成 3x3 拼圖並打亂，開始拖曳挑戰你的還原速度！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

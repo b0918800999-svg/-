@@ -1,0 +1,24 @@
+{
+  "name": "佳萍彩虹拼圖 Pro",
+  "short_name": "彩虹拼圖",
+  "description": "上傳自己的照片，挑戰 4×4、5×5、6×6、8×8 拼圖模式，打造專屬拼圖相簿。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff69b4",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
